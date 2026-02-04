@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000 url('bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.scanlines {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%);
+    background-size: 100% 3px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.contact-container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 600px;
+    background: rgba(10, 20, 30, 0.9);
+    border: 1px solid #87ceeb;
+    padding: 40px;
+    box-shadow: 0 0 30px rgba(0, 242, 255, 0.1);
+}
+
+.terminal-header {
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(135, 206, 235, 0.3);
+    padding-bottom: 15px;
+}
+
+.status-bar {
+    font-size: 0.7rem;
+    color: #00ff00;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.pulse {
+    width: 8px;
+    height: 8px;
+    background: #00ff00;
+    border-radius: 50%;
+    animation: pulse-glow 1.5s infinite;
+}
+
+@keyframes pulse-glow {
+    0% { transform: scale(1); opacity: 1; }
+    70% { transform: scale(2.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 0; }
+}
+
+.title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    color: #87ceeb;
+}
+
+.contact-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-card {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.02);
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #87ceeb;
+    background: rgba(135, 206, 235, 0.05);
+}
+
+.label {
+    display: block;
+    font-size: 0.7rem;
+    color: #87ceeb;
+    margin-bottom: 5px;
+}
+
+.value {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.exit-btn {
+    display: inline-block;
+    margin-top: 30px;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #fff;
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.exit-btn:hover {
+    background: #fff;
+    color: #000;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iman Chatterjee | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="screen-overlay"></div>
+
+    <main class="container">
+        <header class="header">
+            <h1>IMAN CHATTERJEE</h1>
+            <p class="tagline">AN ENTHUSIAST TRYING TO BE AN ENGINEER</p>
+        </header>
+
+        <div class="profile-container">
+            <div class="ring-outer">
+                <div class="ring-inner">
+                    <img src="profile.jpg" alt="Profile Photo" class="profile-img">
+                </div>
+            </div>
+        </div>
+
+        <nav class="hex-grid">
+            <a href="about.html" class="hex">
+                <div class="hex-content">
+                    <span class="icon">👤</span>
+                    <span class="label">ABOUT ME</span>
+                </div>
+            </a>
+
+           <a href="skills.html" class="hex">
+    <div class="hex-content">
+        <span class="icon">⚙️</span>
+        <span class="label">SKILLS</span>
+    </div>
+</a>
+
+       <a href="projects.html" class="hex">
+    <div class="hex-content">
+        <span class="icon">🚀</span>
+        <span class="label">PROJECTS</span>
+    </div>
+</a>
+
+            <a href="contact.html" class="hex">
+    <div class="hex-content">
+        <span class="icon">✉️</span>
+        <span class="label">CONTACT ME</span>
+    </div>
+</a>
+
+        <footer class="footer">
+            <div class="gold-line"></div>
+            <p id="clock">LOADING SYSTEM TIME...</p>
+        </footer>
+    </main>
+
+    <script>
+        // Real-time HUD Clock Script
+        function updateClock() {
+            const now = new Date();
+            const days = ["SUNDAY", "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY"];
+            const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+            
+            const dayName = days[now.getDay()];
+            const monthName = months[now.getMonth()];
+            const date = String(now.getDate()).padStart(2, '0');
+            const year = now.getFullYear();
+            
+            const time = now.toLocaleTimeString('en-GB', { hour12: false });
+            
+            const dateStr = `${dayName}, ${monthName} ${date}, ${year}`;
+            document.getElementById('clock').innerText = `${dateStr} | ${time} IST`;
+        }
+
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>

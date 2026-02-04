@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000 url('bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.scanlines {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%), 
+                linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+    background-size: 100% 3px, 3px 100%;
+    pointer-events: none;
+}
+
+.about-container {
+    width: 90%;
+    max-width: 600px;
+    background: rgba(10, 20, 30, 0.85);
+    border: 1px solid #87ceeb;
+    box-shadow: 0 0 20px rgba(135, 206, 235, 0.2);
+    backdrop-filter: blur(10px);
+    position: relative;
+    z-index: 2;
+}
+
+.terminal-header {
+    background: rgba(135, 206, 235, 0.2);
+    padding: 10px 15px;
+    border-bottom: 1px solid #87ceeb;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    background: #00ff00;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00ff00;
+}
+
+.title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+.bio-content {
+    padding: 40px;
+}
+
+.main-title {
+    font-family: 'Orbitron', sans-serif;
+    color: #87ceeb;
+    margin-bottom: 20px;
+    letter-spacing: 4px;
+}
+
+.text-box p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+.highlight {
+    color: #fff;
+    text-shadow: 0 0 10px #87ceeb;
+    font-weight: bold;
+}
+
+.stats-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+}
+
+.stat-item {
+    font-size: 0.8rem;
+    color: #87ceeb;
+}
+
+.stat-item span {
+    color: #666;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 40px;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #fff;
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #fff;
+    color: #000;
+}
